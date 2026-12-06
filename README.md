@@ -1,5 +1,7 @@
 # Día—Noche
 
+![Busto en dos tintas, de día](public/cover.png)
+
 Una escena. El verbo es **pasar**.
 
 El tiempo tiene una deriva constante hacia adelante. El scroll no ilustra el día y la noche: empuja esa misma velocidad. Hacia arriba el día se adelanta, hacia abajo se devuelve. No hay página; el ciclo no termina.
