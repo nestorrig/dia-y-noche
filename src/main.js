@@ -277,9 +277,11 @@ class DiaNoche {
   }
 
   async setupSculpture() {
-    const gltf = await new GLTFLoader().loadAsync(
-      "/sculpture_bust_of_roza_loewenfeld.glb",
-    );
+    const modelUrl = new URL(
+      `${import.meta.env.BASE_URL}sculpture_bust_of_roza_loewenfeld.glb`,
+      window.location.href,
+    ).href;
+    const gltf = await new GLTFLoader().loadAsync(modelUrl);
     const bust = gltf.scene;
 
     bust.traverse((child) => {
