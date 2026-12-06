@@ -1,0 +1,110 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --ink: #004bff;
+  --paper: #f7f4ee;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  touch-action: none;
+  user-select: none;
+}
+
+canvas.threejs {
+  position: fixed;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.mark,
+.hint,
+.unsupported {
+  position: fixed;
+  z-index: 2;
+  margin: 0;
+  pointer-events: none;
+}
+
+.mark {
+  left: clamp(1.1rem, 3vw, 2rem);
+  bottom: clamp(1.05rem, 3vw, 1.8rem);
+}
+
+.kicker {
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.kicker {
+  margin: 0;
+}
+
+.verb {
+  margin: 0.15rem 0 0;
+  font-weight: 500;
+  font-size: clamp(2.6rem, 7vw, 4.4rem);
+  letter-spacing: -0.05em;
+  line-height: 0.88;
+}
+
+.state {
+  margin: 0.4rem 0 0;
+  font-size: 1rem;
+  letter-spacing: -0.02em;
+}
+
+.hint {
+  right: clamp(1.1rem, 3vw, 2rem);
+  bottom: clamp(1.2rem, 3vw, 2rem);
+  max-width: 16rem;
+  text-align: right;
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+
+.hint p {
+  margin: 0 0 0.85rem;
+}
+
+.hint p:last-child {
+  margin-bottom: 0;
+}
+
+.hint span {
+  display: block;
+  margin-bottom: 0.2rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.unsupported {
+  display: none;
+  inset: auto 1.25rem 6.5rem 1.25rem;
+  max-width: 22rem;
+  line-height: 1.45;
+}
+
+body.no-webgpu .unsupported {
+  display: block;
+}
+
+body.no-webgpu canvas {
+  display: none;
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <title>Día—Noche</title>
+  <meta name="title" content="Día—Noche" />
+  <meta name="description"
+    content="El tiempo pasa solo. Scroll hacia arriba lo adelanta y hacia abajo lo devuelve. Una escena con Three.js y WebGPU." />
+  <meta name="language" content="es" />
+  <meta name="author" content="Nestor Rios Garcia, nestorrigs@gmail.com" />
+  <meta name="theme-color" content="#004bff" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+
+<body>
+  <canvas class="threejs"></canvas>
+
+  <header class="mark">
+    <p class="kicker">Día—Noche</p>
+    <h1 class="verb">pasar</h1>
+    <p class="state">día</p>
+  </header>
+
+  <aside class="hint">
+    <p>
+      <span>Al hacer scroll</span>
+      el busto orbita, el día avanza o retrocede y los dos colores se mezclan.
+    </p>
+    <p>
+      <span>Al soltar</span>
+      Se pierde saturación.
+    </p>
+  </aside>
+
+  <p class="unsupported">Esta escena necesita WebGPU. Ábrela en Chrome o Edge reciente.</p>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
